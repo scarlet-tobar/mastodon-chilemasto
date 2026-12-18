@@ -2529,6 +2529,9 @@ en:
     review_link: Review terms of service
     title: The terms of service of %{domain} are changing
   themes:
+    mastodon-bird-ui-accessible-plus: Mastodon Bird UI (Ultra accessible Plus+)
+    mastodon-bird-ui-accessible: Mastodon Bird UI (Ultra accessible)
+    mastodon-bird-ui-auto: Mastodon Bird UI
     default: Mastodon
   time:
     formats:
